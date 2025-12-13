@@ -32,8 +32,6 @@ if (menuIcon) {
         navbar.classList.toggle('active'); // Mostra/Esconde a navegação no mobile
     };
 }
-
-
 // 4. Script para mostrar/esconder descrição da Ferramenta ao Clicar (CORRIGIDO)
 document.querySelectorAll('.ferramenta-logo.toggle-desc').forEach(logo => {
     logo.addEventListener('click', () => {
