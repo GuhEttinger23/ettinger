@@ -19,9 +19,8 @@
         <i class="fas fa-bars" id="menu-icon"></i>
         
         <nav class="navbar">
-            <a href="#home">Home</a>
             <a href="#projetos">Projetos</a>
-            <a href="#servicos">Serviços</a>
+            <a href="#servicos">Especialidades</a>
             <a href="#sobre">Sobre</a>
             <a href="#contato" class="btn-contato">Contato</a>
         </nav>
@@ -29,17 +28,10 @@
 
     <section class="home" id="home">
         <div class="home-content">
-            <p>Olá, Seja Bem-vindo(a)</p>
-            <h1>Sou o <strong>Gustavo</strong>, Programador Full Stack</h1> 
-            
-            <div class="cta-buttons">
-                <a href="#projetos" class="btn-primary">Projetos</a>
-                <a href="#sobre" class="btn-secondary">Sobre</a>
-            </div>
-
-            <div class="social-links">
-                </div>
-        </div>
+    <p>Olá, Seja Bem-vindo(a)</p>
+    <h1>Eu sou <strong id="text-rotate"> o Gustavo</strong></h1> 
+    <div class="social-links"></div>
+         </div> 
 
         <div class="home-avatar">
             <div class="ring-effect">
@@ -55,6 +47,9 @@
             <a href="#" class="tag-item">Prototipagem</a>
             <a href="#" class="tag-item">Design Responsivo</a>
             <a href="#" class="tag-item">HTML/CSS</a>
+            <a href="#" class="tag-item">Python</a>
+            <a href="#" class="tag-item">SupaBase</a>
+            <a href="#" class="tag-item">MySQL</a>
             <a href="#" class="tag-item">JavaScript</a>
 
             <a href="#" class="tag-item">App Design</a>
@@ -62,56 +57,61 @@
             <a href="#" class="tag-item">Prototipagem</a>
             <a href="#" class="tag-item">Design Responsivo</a>
             <a href="#" class="tag-item">HTML/CSS</a>
+            <a href="#" class="tag-item">Python</a>
+            <a href="#" class="tag-item">SupaBase</a>
+            <a href="#" class="tag-item">MySQL</a>
             <a href="#" class="tag-item">JavaScript</a>
         </div>
     </section>
     
-    <section class="projetos" id="projetos">
-        <h2>Meus Projetos</h2>
-        <p class="subtitle">Programador Full Stack (projetos ilustrações)</p>
-        <div class="projetos-grid">
-            <div class="projeto-card">
-                <img src="./img/projeto-dr-alberto.jpg" alt="Projeto Dr. Jose Alberto"> 
-                <h3>Dr. Jose Alberto</h3>
-                <p>Site institucional e design completo para clínica...</p>
-                <div class="card-tags">
-                    <span class="tech-tag">UX/UI</span>
-                    <span class="tech-tag">Landing Page</span>
-                </div>
-            </div>
-            <div class="projeto-card">
-                <img src="./img/projeto-landing-page.jpg" alt="Landing Page">
-                <h3>Landing Page</h3>
-                <p>Otimização de conversão e design moderno.</p>
-                <div class="card-tags">
-                    <span class="tech-tag">HTML</span>
-                    <span class="tech-tag">CSS</span>
-                </div>
-            </div>
-            <div class="projeto-card">
-                <img src="./img/projeto-ecommerce.jpg" alt="E-commerce">
-                <h3>E-commerce Moda</h3>
-                <p>Loja virtual completa com foco em usabilidade.</p>
-                <div class="card-tags">
-                    <span class="tech-tag">Full Stack</span>
-                    <span class="tech-tag">Wordpress</span>
+   <section class="projetos" id="projetos">
+    <h2 class="section-title">Meus <strong>Projetos</strong></h2>
+    
+    <div class="projetos-grid">
+        <div class="projeto-card">
+            <img src="./img/creat.png" alt="Creat Hub"> <div class="projeto-info">
+                <h3>Creat Hub</h3>
+                <p>Plataforma moderna de conexões e hub criativo.</p>
+                <div class="projeto-botoes">
+                    <a href="https://creat-hub-txsf.vercel.app/" target="_blank" class="btn-projeto">
+                        <i class="fas fa-external-link-alt"></i> Ver Site
+                    </a>
+                    <a href="https://github.com/GuhEttinger23/Creat_Hub" target="_blank" class="btn-projeto outline">
+                        <i class="fab fa-github"></i> Código
+                    </a>
                 </div>
             </div>
         </div>
-        <a href="#" class="btn-primary" style="margin-top: 40px;">Ver mais</a>
-    </section>
+
+        <div class="projeto-card">
+            <img src="./img/mazzo.png" alt="Mazzo Drones">
+            <div class="projeto-info">
+                <h3>Mazzo Drones</h3>
+                <p>Landing page profissional para serviços de drones.</p>
+                <div class="projeto-botoes">
+                    <a href="https://mazzo-drones.vercel.app/" target="_blank" class="btn-projeto">
+                        <i class="fas fa-external-link-alt"></i> Ver Site
+                    </a>
+                    <a href="https://github.com/GuhEttinger23/Mazzo_Drones" target="_blank" class="btn-projeto outline">
+                        <i class="fab fa-github"></i> Código
+                    </a>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
 
     <section class="servicos" id="servicos">
-        <h2>Serviços</h2>
-        <p class="subtitle">Serviços e tecnologias</p>
+        <h2>Especialidades</h2>
+        <p class="subtitle">Minhas soluções</p>
         <div class="servicos-grid">
             <div class="servico-item">
-                <h3>Desenvolvimento Web</h3>
+                <h3>Front-end</h3>
                 <p>Desenvolvimento completo de websites responsivos, rápidos e otimizados para SEO.</p>
             </div>
             <div class="servico-item">
                 <h3>Back-end (API)</h3>
-                <p>Criação de APIs robustas e escaláveis usando Node.js, Python ou PHP.</p>
+                <p>Criação de APIs robustas e escaláveis usando Python.</p>
             </div>
             <div class="servico-item">
                 <h3>UX/UI Design</h3>
@@ -120,6 +120,10 @@
             <div class="servico-item">
                 <h3>Landing Pages</h3>
                 <p>Criação de páginas estratégicas focadas em alta conversão de vendas ou campanhas.</p>
+            </div>
+            <div class="servico-item">
+                <h3>Banco de Dados e Tabelas</h3>
+                <p>Modelagem e implementação de bancos de dados para sistemas que armazenam dados, organizadas em linhas (registros) e colunas (campos).</p>
             </div>
         </div>
     </section>
@@ -170,7 +174,16 @@
                 <p>GitHub</p>
                 <div class="ferramenta-descricao">Plataforma de controle de versão e colaboração de código.</div>
             </div>
-            
+            <div class="ferramenta-logo toggle-desc">
+                <img src="./img/supabase-removebg-preview.png" alt="Supabase"> 
+                <p>Supabase</p>
+                <div class="ferramenta-descricao">Plataforma de backend como serviço com banco de dados PostgreSQL.</div>
+            </div>
+            <div class="ferramenta-logo toggle-desc">
+                <img src="./img/mysql-logo-png-image-11660514413jvwkcjh4av-removebg-preview.png" alt="MySQL"> 
+                <p>MySQL</p>
+                <div class="ferramenta-descricao">Sistema de gerenciamento de banco de dados relacional.</div>
+            </div>
         </div>
     </section>
 
@@ -194,46 +207,40 @@
         <div class="sobre-texto">
             <h2>Quem é o Gustavo?</h2>
             <p>Eu sou o Gustavo, tenho 16 anos e moro em São Paulo. Atualmente estou no segundo ano do ensino médio e faço um curso de Programação Full Stack. Descobri nesse universo algo que tem tudo a ver comigo: tecnologia, criatividade e a vontade de aprender sempre mai</p>
-            <p>Desde pequeno, sempre fui muito curioso — gosto de entender como as coisas funcionam e imaginar maneiras de deixá-las ainda melhores. Essa curiosidade me fez mergulhar no mundo da programação, onde posso transformar ideias em projetos reais e dar vida a novas soluções.<p>
-            <p>Gosto de explorar, testar e criar. Cada linha de código é uma nova oportunidade de aprender e evoluir. Acredito que a tecnologia é uma ferramenta poderosa para mudar o mundo — e quero fazer parte dessa transformação.</p>
+            <p>Desde pequeno, sempre fui muito curioso gosto de entender como as coisas funcionam e imaginar maneiras de deixá-las ainda melhores. Essa curiosidade me fez mergulhar no mundo da programação, onde posso transformar ideias em projetos reais e dar vida a novas soluções.<p>
+            <p>Gosto de explorar, testar e criar. Cada linha de código é uma nova oportunidade de aprender e evoluir. Acredito que a tecnologia é uma ferramenta poderosa para mudar o mundo  e quero fazer parte dessa transformação.</p>
             <a href="#contato" class="btn-primary" style="margin-top: 20px;">Fale Comigo</a>
         </div>
     </section>
 
     <section class="contato" id="contato">
-        <div class="contato-info">
-            <h2 class="section-title">Contato</h2>
-            <p class="call-to-action">Entre em contato comigo para fazer seus projetos!</p>
+      <div class="contato-info">
+    <h2 class="section-title">Contato</h2>
 
-            <div class="info-item">
-                <i class="fas fa-phone-alt"></i>
-                <a href="https://wa.me/5511984434170" target="_blank">
-                    <p>(11) 98443-4170</p>
-                </a>
-            </div>
-            
-            <div class="info-item">
-                <i class="fas fa-envelope"></i>
-                <a href="mailto:gusta23ettinger@gmail.com">
-                    <p>gusta23ettinger@gmail.com</p>
-                </a>
-            </div>
-            
-            <div class="info-item">
-                <i class="fab fa-instagram"></i>
-                <a href="https://instagram.com/Guh_ettinger" target="_blank">Guh_ettinger</a>
-            </div>
+    <p class="call-to-action">Entre em contato comigo para fazer seus projetos!</p>
+<div class="contato-info">
+    <div class="redes-sociais-grid">
+        <a href="mailto:gusta23ettinger@gmail.com" class="contato-card">
+            <i class="fas fa-envelope"></i>
+            <span>Gmail</span>
+        </a>
+        
+        <a href="https://instagram.com/Guh_ettinger" target="_blank" class="contato-card">
+            <i class="fab fa-instagram"></i>
+            <span>Instagram</span>
+        </a>
 
-            <div class="info-item">
-                <i class="fab fa-linkedin-in"></i>
-                <a href="https://www.linkedin.com/in/gustavo-ettinger-bernardes-639a483a0/" target="_blank">Gustavo Ettinger (LinkedIn)</a>
-            </div>
+        <a href="https://www.linkedin.com/in/gustavo-ettinger-bernardes-639a483a0/" target="_blank" class="contato-card">
+            <i class="fab fa-linkedin-in"></i>
+            <span>LinkedIn</span>
+        </a>
 
-            <div class="info-item">
-                <i class="fab fa-github"></i>
-                <a href="https://github.com/GuhEttinger23" target="_blank">GuhEttinger23 (GitHub)</a>
-            </div>
-            
+        <a href="https://github.com/GuhEttinger23" target="_blank" class="contato-card">
+            <i class="fab fa-github"></i>
+            <span>GitHub</span>
+        </a>
+    </div>
+</div>      
             <a href="https://wa.me/5511984434170?text=Olá,%20gostaria%20de%20saber%20mais%20sobre%20seus%20serviços." 
                class="btn-primary btn-enviar" target="_blank">
                Enviar mensagem
@@ -246,7 +253,7 @@
     </section>
 
   <footer class="footer">
-    <p>&copy; 2025 Ettinger. Todos os direitos reservados.</p>
+    <p>&copy; 2026 Ettinger. Todos os direitos reservados.</p>
 </footer>
     <script src="script.js"></script>
 </body>

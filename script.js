@@ -47,3 +47,24 @@ document.querySelectorAll('.ferramenta-logo.toggle-desc').forEach(logo => {
         });
     });
 });
+const textElement = document.getElementById("text-rotate");
+const phrases = ["o Gustavo", "Programador Full Stack"];
+let index = 0;
+
+function rotateText() {
+    // 1. Inicia o efeito de sumir (fade-out)
+    textElement.classList.add("fade-out");
+
+    // Aguarda o tempo da animação de sumir para trocar o texto
+    setTimeout(() => {
+        index = (index + 1) % phrases.length;
+        textElement.innerText = phrases[index];
+
+        // 2. Faz o texto reaparecer (fade-in)
+        textElement.classList.remove("fade-out");
+    }, 500); // 0.5 segundos é o tempo que ele leva para sumir
+}
+
+// --- CONTROLE DE TEMPO AQUI ---
+// Altere o '4000' para mudar quanto tempo cada frase fica na tela (4000 = 4 segundos)
+setInterval(rotateText, 4000);

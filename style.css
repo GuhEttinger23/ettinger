@@ -124,7 +124,18 @@ section {
 .home-content h1 strong {
   color: var(--cor-acento-roxo);
 }
+/* Classe para o efeito de transição */
+#text-rotate {
+    /* 0.8s define a velocidade do efeito fade. 
+       Quanto maior o número, mais devagar ele some/aparece */
+    transition: opacity 0.8s ease-in-out; 
+    display: inline-block;
+    min-width: 250px; 
+}
 
+.fade-out {
+    opacity: 0;
+}
 .cta-buttons {
   margin-top: 30px;
   display: flex;
@@ -335,6 +346,46 @@ section {
   margin-right: 5px;
 }
 
+/* Container dos botões do projeto */
+.projeto-botoes {
+    display: flex;
+    gap: 10px;
+    margin-top: 15px;
+}
+
+/* Estilo base do botão de projeto */
+.btn-projeto {
+    padding: 8px 15px;
+    background: var(--cor-acento-roxo);
+    color: white;
+    text-decoration: none;
+    border-radius: 5px;
+    font-size: 14px;
+    font-weight: bold;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    transition: var(--transicao-rapida);
+    border: 1px solid var(--cor-acento-roxo);
+}
+
+/* Estilo do botão "Código" (Vazado/Outline) */
+.btn-projeto.outline {
+    background: transparent;
+    border: 1px solid var(--cor-acento-roxo);
+    color: var(--cor-acento-roxo);
+}
+
+/* Efeito de Hover */
+.btn-projeto:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 5px 15px rgba(122, 62, 230, 0.3);
+}
+
+.btn-projeto.outline:hover {
+    background: var(--cor-acento-roxo);
+    color: white;
+}
 /* ------------------------------------------ */
 /* 5. SEÇÃO SERVIÇOS */
 /* ------------------------------------------ */
@@ -373,7 +424,19 @@ section {
   color: var(--cor-acento-roxo);
   margin-bottom: 10px;
 }
+@media (max-width: 1024px) {
+  .servicos-grid {
+    /* Em tablets, mostra 3 por linha para não esmagar o conteúdo */
+    grid-template-columns: repeat(3, 1fr);
+  }
+}
 
+@media (max-width: 768px) {
+  .servicos-grid {
+    /* No mobile, volta para 1 por linha para manter a leitura boa */
+    grid-template-columns: 1fr;
+  }
+}
 /* ------------------------------------------ */
 /* 6. SEÇÃO FERRAMENTAS (CLIQUE/DESCRIÇÃO) */
 /* ------------------------------------------ */
@@ -610,22 +673,54 @@ section {
   color: var(--cor-acento-roxo);
 }
 
-.info-item {
-  display: flex;
-  align-items: center;
-  margin-bottom: 20px;
-  font-size: 18px;
-  color: var(--cor-texto-secundario);
+/* Container das redes */
+.redes-sociais-grid {
+    display: grid;
+    /* Isso força a criação de 2 colunas lado a lado */
+    grid-template-columns: repeat(2, 200px); 
+    gap: 15px;
+    margin-bottom: 30px;
 }
 
-.info-item i {
-  color: var(--cor-acento-roxo);
-  margin-right: 15px;
-  font-size: 20px;
-  width: 25px;
-  text-align: center;
+/* O Bloco/Card individual */
+.contato-card {
+    background: var(--cor-fundo-secundario); /* Cor #151515 do seu arquivo */
+    border: 1px solid rgba(122, 62, 230, 0.4); 
+    border-radius: 12px;
+    padding: 25px 15px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-decoration: none;
+    transition: all var(--transicao-rapida);
 }
 
+/* Ícone */
+.contato-card i {
+    font-size: 30px;
+    color: var(--cor-acento-roxo); /* Roxo #7a3ee6 */
+    margin-bottom: 10px;
+}
+
+/* Texto */
+.contato-card span {
+    color: var(--cor-texto-principal);
+    font-weight: bold;
+    font-size: 16px;
+}
+
+/* Efeito de hover igual ao da sua imagem (bloco todo roxo) */
+.contato-card:hover {
+    background: var(--cor-acento-roxo);
+    transform: translateY(-5px);
+    box-shadow: 0 5px 15px rgba(122, 62, 230, 0.4);
+}
+
+/* Muda ícone e texto para branco no hover */
+.contato-card:hover i, 
+.contato-card:hover span {
+    color: #ffffff;
+}
 .btn-enviar {
   margin-top: 30px;
   background: var(--cor-acento-roxo);
